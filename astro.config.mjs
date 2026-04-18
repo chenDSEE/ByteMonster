@@ -27,7 +27,7 @@ import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-cop
 // https://astro.build/config
 export default defineConfig({
 	site: "https://chendsee.github.io",
-	base: "/",
+	base: "/ByteMonster/",
 	trailingSlash: "always",
 	integrations: [
 		tailwind({
